@@ -25,3 +25,17 @@ The provider host in `main.tf` is set for Windows.
 - `main`: stable releases
 - `dev`: integration
 - `feature/*`: one branch per change, merged by pull request
+
+## Screenshots
+
+### Web page
+![Web page](screenshots/webpage.png)
+
+### Pull request
+![Pull request](screenshots/pull-request.png)
+
+### Merging
+![Merge](screenshots/merge.png)
+
+### Merge conflict
+![Merge conflict](screenshots/merge-conflict.png)
